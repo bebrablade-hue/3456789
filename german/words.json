@@ -982,8 +982,8 @@
   {
     "de": "aussehen",
     "ru": "выглядеть",
-    "example": "Ich möchte aussehen.",
-    "translation": "Я хочу выглядеть.",
+    "example": "Du siehst heute müde aus.",
+    "translation": "Сегодня ты выглядишь уставшим.",
     "level": "A2"
   },
   {
@@ -1066,8 +1066,8 @@
   {
     "de": "bitten",
     "ru": "просить",
-    "example": "Ich möchte bitten.",
-    "translation": "Я хочу просить.",
+    "example": "Ich bitte dich um Hilfe.",
+    "translation": "Я прошу тебя о помощи.",
     "level": "A2"
   },
   {
@@ -1220,8 +1220,8 @@
   {
     "de": "folgen",
     "ru": "следовать",
-    "example": "Ich möchte folgen.",
-    "translation": "Я хочу следовать.",
+    "example": "Bitte folgen Sie mir.",
+    "translation": "Пожалуйста, следуйте за мной.",
     "level": "A2"
   },
   {
@@ -1248,8 +1248,8 @@
   {
     "de": "gehören",
     "ru": "принадлежать",
-    "example": "Ich möchte gehören.",
-    "translation": "Я хочу принадлежать.",
+    "example": "Das Buch gehört mir.",
+    "translation": "Эта книга принадлежит мне.",
     "level": "A2"
   },
   {
@@ -1295,10 +1295,10 @@
     "level": "A2"
   },
   {
-    "de": "interessieren",
-    "ru": "интересовать",
-    "example": "Ich möchte interessieren.",
-    "translation": "Я хочу интересовать.",
+    "de": "sich interessieren für + Akk.",
+    "ru": "интересоваться чем-либо",
+    "example": "Ich interessiere mich für Sport.",
+    "translation": "Я интересуюсь спортом.",
     "level": "A2"
   },
   {
@@ -1318,8 +1318,8 @@
   {
     "de": "klappen",
     "ru": "получаться",
-    "example": "Ich möchte klappen.",
-    "translation": "Я хочу получаться.",
+    "example": "Heute hat alles gut geklappt.",
+    "translation": "Сегодня всё прошло хорошо.",
     "level": "A2"
   },
   {
@@ -1360,8 +1360,8 @@
   {
     "de": "lassen",
     "ru": "позволять, оставлять",
-    "example": "Ich möchte lassen.",
-    "translation": "Я хочу позволять, оставлять.",
+    "example": "Lass mich bitte ausreden.",
+    "translation": "Пожалуйста, дай мне договорить.",
     "level": "A2"
   },
   {
@@ -1374,8 +1374,8 @@
   {
     "de": "legen",
     "ru": "класть",
-    "example": "Ich möchte legen.",
-    "translation": "Я хочу класть.",
+    "example": "Ich lege das Buch auf den Tisch.",
+    "translation": "Я кладу книгу на стол.",
     "level": "A2"
   },
   {
@@ -1444,8 +1444,8 @@
   {
     "de": "mitteilen",
     "ru": "сообщать",
-    "example": "Ich möchte mitteilen.",
-    "translation": "Я хочу сообщать.",
+    "example": "Bitte teilen Sie mir die Adresse mit.",
+    "translation": "Пожалуйста, сообщите мне адрес.",
     "level": "A2"
   },
   {
@@ -1549,8 +1549,8 @@
   {
     "de": "riechen",
     "ru": "пахнуть",
-    "example": "Ich möchte riechen.",
-    "translation": "Я хочу пахнуть.",
+    "example": "Die Blumen riechen gut.",
+    "translation": "Цветы приятно пахнут.",
     "level": "A2"
   },
   {
@@ -1570,8 +1570,8 @@
   {
     "de": "schaffen",
     "ru": "справляться, создавать",
-    "example": "Ich möchte schaffen.",
-    "translation": "Я хочу справляться, создавать.",
+    "example": "Wir schaffen das zusammen.",
+    "translation": "Мы справимся с этим вместе.",
     "level": "A2"
   },
   {
@@ -1591,8 +1591,8 @@
   {
     "de": "schmecken",
     "ru": "быть вкусным",
-    "example": "Ich möchte schmecken.",
-    "translation": "Я хочу быть вкусным.",
+    "example": "Die Suppe schmeckt sehr gut.",
+    "translation": "Суп очень вкусный.",
     "level": "A2"
   },
   {
@@ -1633,8 +1633,8 @@
   {
     "de": "steigen",
     "ru": "подниматься",
-    "example": "Ich möchte steigen.",
-    "translation": "Я хочу подниматься.",
+    "example": "Die Preise steigen.",
+    "translation": "Цены растут.",
     "level": "A2"
   },
   {
@@ -1808,8 +1808,8 @@
   {
     "de": "zunehmen",
     "ru": "увеличиваться, набирать",
-    "example": "Ich möchte zunehmen.",
-    "translation": "Я хочу увеличиваться, набирать.",
+    "example": "Der Verkehr nimmt zu.",
+    "translation": "Движение усиливается.",
     "level": "A2"
   },
   {
@@ -1843,8 +1843,8 @@
   {
     "de": "abhängig",
     "ru": "зависимый",
-    "example": "Das ist sehr abhängig.",
-    "translation": "Это очень зависимый.",
+    "example": "Das Ergebnis ist davon abhängig.",
+    "translation": "Результат зависит от этого.",
     "level": "A2"
   },
   {
@@ -1857,8 +1857,8 @@
   {
     "de": "allgemein",
     "ru": "общий",
-    "example": "Das ist sehr allgemein.",
-    "translation": "Это очень общий.",
+    "example": "Das ist allgemein bekannt.",
+    "translation": "Это общеизвестно.",
     "level": "A2"
   },
   {
@@ -2011,8 +2011,8 @@
   {
     "de": "eigen",
     "ru": "собственный",
-    "example": "Das ist sehr eigen.",
-    "translation": "Это очень собственный.",
+    "example": "Das ist mein eigenes Zimmer.",
+    "translation": "Это моя собственная комната.",
     "level": "A2"
   },
   {
@@ -2130,15 +2130,15 @@
   {
     "de": "geeignet",
     "ru": "подходящий",
-    "example": "Das ist sehr geeignet.",
-    "translation": "Это очень подходящий.",
+    "example": "Diese Übung ist gut geeignet.",
+    "translation": "Это упражнение хорошо подходит.",
     "level": "A2"
   },
   {
     "de": "gemeinsam",
     "ru": "совместный",
-    "example": "Das ist sehr gemeinsam.",
-    "translation": "Это очень совместный.",
+    "example": "Wir lernen gemeinsam Deutsch.",
+    "translation": "Мы вместе учим немецкий.",
     "level": "A2"
   },
   {
@@ -2354,8 +2354,8 @@
   {
     "de": "öffentlich",
     "ru": "общественный",
-    "example": "Das ist sehr öffentlich.",
-    "translation": "Это очень общественный.",
+    "example": "Der Park ist öffentlich zugänglich.",
+    "translation": "Парк открыт для посещения.",
     "level": "A2"
   },
   {
@@ -2452,8 +2452,8 @@
   {
     "de": "tätig",
     "ru": "работающий, действующий",
-    "example": "Das ist sehr tätig.",
-    "translation": "Это очень работающий, действующий.",
+    "example": "Sie ist als Trainerin tätig.",
+    "translation": "Она работает тренером.",
     "level": "A2"
   },
   {
@@ -2508,8 +2508,8 @@
   {
     "de": "verfügbar",
     "ru": "доступный",
-    "example": "Das ist sehr verfügbar.",
-    "translation": "Это очень доступный.",
+    "example": "Das Zimmer ist noch verfügbar.",
+    "translation": "Комната ещё свободна.",
     "level": "A2"
   },
   {
@@ -2550,8 +2550,8 @@
   {
     "de": "wirklich",
     "ru": "настоящий",
-    "example": "Das ist sehr wirklich.",
-    "translation": "Это очень настоящий.",
+    "example": "Das ist wirklich wichtig.",
+    "translation": "Это действительно важно.",
     "level": "A2"
   }
 ]
