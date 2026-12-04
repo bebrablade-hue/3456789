@@ -5,7 +5,7 @@
 </style></head><body><main class="app"><header class="top"><div class="flag">🇩🇪</div><h1>Немецкий каждый день</h1><p>Слова уровня A2–B1 с переводом и примерами</p></header>
 <section class="card"><div class="tag" id="dayLabel">Слово дня</div><div class="word" id="word">Загрузка…</div><span class="level" id="level">A2–B1</span><div class="translation" id="translation"></div><div class="example"><b>Пример:</b><span id="example"></span><br><span id="exampleRu" class="small"></span></div><div class="actions"><button class="btn primary" id="next">Следующее слово →</button><button class="btn secondary" id="showAll">Весь словарь</button></div></section>
 <section class="section"><h2>🧠 Проверь себя</h2><div class="small" id="quizQuestion">Выбери перевод слова</div><div id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div></section>
-<section class="section"><h2>📚 Мой прогресс</h2><div class="small" id="count">Загрузка…</div><div class="progress"><div class="bar" id="bar"></div></div><p class="small">В словаре 40 слов и выражений уровня A2–B1. Слова, которые ты правильно переводишь, засчитываются в прогресс.</p></section><footer>Немецкий шаг за шагом 🇩🇪</footer></main>
+<section class="section"><h2>📚 Мой прогресс</h2><div class="small" id="count">Загрузка…</div><div class="progress"><div class="bar" id="bar"></div></div><p class="small">В словаре 365 слов и выражений уровня A2–B1 — по одному на каждый день года. Слова, которые ты правильно переводишь, засчитываются в прогресс.</p></section><footer>Немецкий шаг за шагом 🇩🇪</footer></main>
 <script>
 let words=[];let index=Math.floor(Date.now()/86400000);let learned=JSON.parse(localStorage.getItem('deutsch-learned-v2')||'[]');
 const $=s=>document.querySelector(s);
