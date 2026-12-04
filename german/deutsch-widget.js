@@ -19,7 +19,8 @@ if (!Array.isArray(words) || words.length === 0) {
   m.font = Font.systemFont(12);
 } else {
   const day = Math.floor(Date.now() / 86400000);
-  const item = words[((day % words.length) + words.length) % words.length];
+  const selectedIndex = ((day % words.length) + words.length) % words.length;
+  const item = words[selectedIndex];
   const h = w.addText("🇩🇪 НЕМЕЦКОЕ СЛОВО ДНЯ");
   h.font = Font.boldSystemFont(10);
   h.textColor = new Color("#bfdbfe");
@@ -41,7 +42,7 @@ if (!Array.isArray(words) || words.length === 0) {
   const foot = w.addText("Немецкий каждый день");
   foot.font = Font.systemFont(9);
   foot.textColor = new Color("#93c5fd");
-  w.url = "https://bebrablade-hue.github.io/3456789/german/";
+  w.url = "https://bebrablade-hue.github.io/3456789/german/#word=" + selectedIndex;
 }
 Script.setWidget(w);
 Script.complete();
