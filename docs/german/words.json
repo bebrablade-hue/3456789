@@ -1,0 +1,282 @@
+[
+  {
+    "de": "die Erfahrung",
+    "ru": "опыт",
+    "example": "Ich habe gute Erfahrungen mit dem Lernen gemacht.",
+    "translation": "У меня хороший опыт в обучении.",
+    "level": "B1"
+  },
+  {
+    "de": "sich entscheiden",
+    "ru": "решать, принимать решение",
+    "example": "Ich muss mich heute entscheiden.",
+    "translation": "Мне нужно принять решение сегодня.",
+    "level": "B1"
+  },
+  {
+    "de": "zuverlässig",
+    "ru": "надёжный",
+    "example": "Mein Freund ist sehr zuverlässig.",
+    "translation": "Мой друг очень надёжный.",
+    "level": "B1"
+  },
+  {
+    "de": "die Möglichkeit",
+    "ru": "возможность",
+    "example": "Wir haben die Möglichkeit, Deutsch zu üben.",
+    "translation": "У нас есть возможность практиковать немецкий.",
+    "level": "B1"
+  },
+  {
+    "de": "teilnehmen an + Dat.",
+    "ru": "участвовать в",
+    "example": "Ich nehme an einem Sprachkurs teil.",
+    "translation": "Я участвую в языковом курсе.",
+    "level": "B1"
+  },
+  {
+    "de": "die Bewerbung",
+    "ru": "заявление, заявка на работу",
+    "example": "Ich schreibe eine Bewerbung.",
+    "translation": "Я пишу заявление о приёме на работу.",
+    "level": "B1"
+  },
+  {
+    "de": "sich erinnern an + Akk.",
+    "ru": "вспоминать о",
+    "example": "Ich erinnere mich an unseren Urlaub.",
+    "translation": "Я вспоминаю наш отпуск.",
+    "level": "B1"
+  },
+  {
+    "de": "die Umgebung",
+    "ru": "окрестности, окружающая обстановка",
+    "example": "Die Umgebung ist sehr ruhig.",
+    "translation": "Окрестности очень спокойные.",
+    "level": "B1"
+  },
+  {
+    "de": "die Veranstaltung",
+    "ru": "мероприятие",
+    "example": "Am Samstag gibt es eine interessante Veranstaltung.",
+    "translation": "В субботу будет интересное мероприятие.",
+    "level": "B1"
+  },
+  {
+    "de": "vermeiden",
+    "ru": "избегать",
+    "example": "Wir sollten Stress vermeiden.",
+    "translation": "Нам следует избегать стресса.",
+    "level": "B1"
+  },
+  {
+    "de": "die Voraussetzung",
+    "ru": "предпосылка, условие",
+    "example": "Gute Deutschkenntnisse sind eine wichtige Voraussetzung.",
+    "translation": "Хорошее знание немецкого — важное условие.",
+    "level": "B1"
+  },
+  {
+    "de": "die Entscheidung",
+    "ru": "решение",
+    "example": "Das war eine schwierige Entscheidung.",
+    "translation": "Это было трудное решение.",
+    "level": "B1"
+  },
+  {
+    "de": "sich kümmern um + Akk.",
+    "ru": "заботиться о",
+    "example": "Ich kümmere mich um meinen kleinen Bruder.",
+    "translation": "Я забочусь о младшем брате.",
+    "level": "B1"
+  },
+  {
+    "de": "die Herausforderung",
+    "ru": "сложная задача, вызов",
+    "example": "Deutschlernen ist eine schöne Herausforderung.",
+    "translation": "Изучение немецкого — интересный вызов.",
+    "level": "B1"
+  },
+  {
+    "de": "die Beziehung",
+    "ru": "отношения, связь",
+    "example": "Eine gute Beziehung braucht Vertrauen.",
+    "translation": "Хорошие отношения требуют доверия.",
+    "level": "B1"
+  },
+  {
+    "de": "wahrscheinlich",
+    "ru": "вероятно",
+    "example": "Wahrscheinlich komme ich etwas später.",
+    "translation": "Вероятно, я приду немного позже.",
+    "level": "B1"
+  },
+  {
+    "de": "obwohl",
+    "ru": "хотя",
+    "example": "Obwohl ich müde bin, lerne ich noch.",
+    "translation": "Хотя я устал, я ещё учусь.",
+    "level": "B1"
+  },
+  {
+    "de": "deshalb",
+    "ru": "поэтому",
+    "example": "Ich bin krank, deshalb bleibe ich zu Hause.",
+    "translation": "Я болен, поэтому остаюсь дома.",
+    "level": "A2"
+  },
+  {
+    "de": "trotzdem",
+    "ru": "несмотря на это, всё равно",
+    "example": "Es regnet, trotzdem gehen wir spazieren.",
+    "translation": "Идёт дождь, но мы всё равно идём гулять.",
+    "level": "B1"
+  },
+  {
+    "de": "die Meinung",
+    "ru": "мнение",
+    "example": "Meiner Meinung nach ist das eine gute Idee.",
+    "translation": "По моему мнению, это хорошая идея.",
+    "level": "B1"
+  },
+  {
+    "de": "sich vorbereiten auf + Akk.",
+    "ru": "готовиться к",
+    "example": "Ich bereite mich auf die Prüfung vor.",
+    "translation": "Я готовлюсь к экзамену.",
+    "level": "B1"
+  },
+  {
+    "de": "die Ausbildung",
+    "ru": "профессиональное образование, обучение",
+    "example": "Nach der Schule möchte ich eine Ausbildung machen.",
+    "translation": "После школы я хочу получить профессиональное образование.",
+    "level": "B1"
+  },
+  {
+    "de": "die Freizeit",
+    "ru": "свободное время",
+    "example": "In meiner Freizeit treibe ich gern Sport.",
+    "translation": "В свободное время я люблю заниматься спортом.",
+    "level": "A2"
+  },
+  {
+    "de": "sich interessieren für + Akk.",
+    "ru": "интересоваться чем-либо",
+    "example": "Ich interessiere mich für Sport und Musik.",
+    "translation": "Я интересуюсь спортом и музыкой.",
+    "level": "A2"
+  },
+  {
+    "de": "die Gesundheit",
+    "ru": "здоровье",
+    "example": "Gesundheit ist wichtiger als Geld.",
+    "translation": "Здоровье важнее денег.",
+    "level": "A2"
+  },
+  {
+    "de": "die Ernährung",
+    "ru": "питание",
+    "example": "Eine gesunde Ernährung ist wichtig.",
+    "translation": "Здоровое питание важно.",
+    "level": "B1"
+  },
+  {
+    "de": "die Umwelt",
+    "ru": "окружающая среда",
+    "example": "Wir müssen die Umwelt schützen.",
+    "translation": "Мы должны защищать окружающую среду.",
+    "level": "B1"
+  },
+  {
+    "de": "der Unterschied",
+    "ru": "разница, отличие",
+    "example": "Was ist der Unterschied zwischen diesen Wörtern?",
+    "translation": "В чём разница между этими словами?",
+    "level": "A2"
+  },
+  {
+    "de": "sich freuen auf + Akk.",
+    "ru": "радоваться предстоящему",
+    "example": "Ich freue mich auf die Ferien.",
+    "translation": "Я с нетерпением жду каникул.",
+    "level": "A2"
+  },
+  {
+    "de": "sich freuen über + Akk.",
+    "ru": "радоваться чему-либо",
+    "example": "Ich freue mich über dein Geschenk.",
+    "translation": "Я радуюсь твоему подарку.",
+    "level": "B1"
+  },
+  {
+    "de": "die Gelegenheit",
+    "ru": "удобный случай, возможность",
+    "example": "Danke für die Gelegenheit.",
+    "translation": "Спасибо за такую возможность.",
+    "level": "B1"
+  },
+  {
+    "de": "erledigen",
+    "ru": "выполнять, улаживать",
+    "example": "Ich muss heute viele Aufgaben erledigen.",
+    "translation": "Сегодня мне нужно выполнить много заданий.",
+    "level": "B1"
+  },
+  {
+    "de": "die Nachricht",
+    "ru": "сообщение, новость",
+    "example": "Ich habe eine Nachricht von meiner Freundin bekommen.",
+    "translation": "Я получил сообщение от подруги.",
+    "level": "A2"
+  },
+  {
+    "de": "empfehlen",
+    "ru": "рекомендовать",
+    "example": "Welches Buch kannst du mir empfehlen?",
+    "translation": "Какую книгу ты можешь мне порекомендовать?",
+    "level": "B1"
+  },
+  {
+    "de": "die Fähigkeit",
+    "ru": "способность, навык",
+    "example": "Teamarbeit ist eine wichtige Fähigkeit.",
+    "translation": "Умение работать в команде — важный навык.",
+    "level": "B1"
+  },
+  {
+    "de": "abhängig von + Dat.",
+    "ru": "зависимый от",
+    "example": "Der Preis ist von der Qualität abhängig.",
+    "translation": "Цена зависит от качества.",
+    "level": "B1"
+  },
+  {
+    "de": "die Reise",
+    "ru": "путешествие",
+    "example": "Wir planen eine Reise nach Berlin.",
+    "translation": "Мы планируем поездку в Берлин.",
+    "level": "A2"
+  },
+  {
+    "de": "die Unterkunft",
+    "ru": "жильё, место проживания",
+    "example": "Wir suchen eine günstige Unterkunft.",
+    "translation": "Мы ищем недорогое жильё.",
+    "level": "B1"
+  },
+  {
+    "de": "vereinbaren",
+    "ru": "договариваться, назначать",
+    "example": "Wir müssen einen Termin vereinbaren.",
+    "translation": "Нам нужно договориться о встрече.",
+    "level": "B1"
+  },
+  {
+    "de": "die Rücksicht",
+    "ru": "внимание к другим, учёт интересов",
+    "example": "Nimm bitte Rücksicht auf die anderen.",
+    "translation": "Пожалуйста, учитывай интересы других.",
+    "level": "B1"
+  }
+]
