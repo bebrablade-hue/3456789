@@ -1,0 +1,182 @@
+[
+  {
+    "de": "der Alltag",
+    "uk": "повсякденне життя",
+    "example": "Mein Alltag ist interessant.",
+    "translation": "Моє повсякденне життя цікаве."
+  },
+  {
+    "de": "lernen",
+    "uk": "вивчати, навчатися",
+    "example": "Ich lerne Deutsch.",
+    "translation": "Я вивчаю німецьку."
+  },
+  {
+    "de": "die Schule",
+    "uk": "школа",
+    "example": "Die Schule beginnt um acht Uhr.",
+    "translation": "Школа починається о восьмій."
+  },
+  {
+    "de": "der Freund",
+    "uk": "друг",
+    "example": "Mein Freund heißt Ali.",
+    "translation": "Мого друга звати Алі."
+  },
+  {
+    "de": "die Familie",
+    "uk": "сім'я",
+    "example": "Meine Familie ist groß.",
+    "translation": "Моя сім'я велика."
+  },
+  {
+    "de": "das Frühstück",
+    "uk": "сніданок",
+    "example": "Ich esse das Frühstück um sieben.",
+    "translation": "Я снідаю о сьомій."
+  },
+  {
+    "de": "das Wasser",
+    "uk": "вода",
+    "example": "Ich trinke Wasser.",
+    "translation": "Я п'ю воду."
+  },
+  {
+    "de": "das Buch",
+    "uk": "книга",
+    "example": "Das Buch ist interessant.",
+    "translation": "Книга цікава."
+  },
+  {
+    "de": "die Arbeit",
+    "uk": "робота",
+    "example": "Meine Mutter geht zur Arbeit.",
+    "translation": "Моя мама йде на роботу."
+  },
+  {
+    "de": "heute",
+    "uk": "сьогодні",
+    "example": "Heute ist Montag.",
+    "translation": "Сьогодні понеділок."
+  },
+  {
+    "de": "morgen",
+    "uk": "завтра",
+    "example": "Morgen lerne ich Deutsch.",
+    "translation": "Завтра я вивчатиму німецьку."
+  },
+  {
+    "de": "gestern",
+    "uk": "учора",
+    "example": "Gestern war ich zu Hause.",
+    "translation": "Учора я був удома."
+  },
+  {
+    "de": "sprechen",
+    "uk": "говорити",
+    "example": "Wir sprechen Deutsch.",
+    "translation": "Ми говоримо німецькою."
+  },
+  {
+    "de": "schreiben",
+    "uk": "писати",
+    "example": "Ich schreibe einen Satz.",
+    "translation": "Я пишу речення."
+  },
+  {
+    "de": "lesen",
+    "uk": "читати",
+    "example": "Ich lese ein Buch.",
+    "translation": "Я читаю книгу."
+  },
+  {
+    "de": "gehen",
+    "uk": "йти",
+    "example": "Ich gehe nach Hause.",
+    "translation": "Я йду додому."
+  },
+  {
+    "de": "fahren",
+    "uk": "їхати",
+    "example": "Ich fahre mit dem Bus.",
+    "translation": "Я їду автобусом."
+  },
+  {
+    "de": "essen",
+    "uk": "їсти",
+    "example": "Wir essen zusammen.",
+    "translation": "Ми їмо разом."
+  },
+  {
+    "de": "trinken",
+    "uk": "пити",
+    "example": "Er trinkt Tee.",
+    "translation": "Він п'є чай."
+  },
+  {
+    "de": "schön",
+    "uk": "гарний, красивий",
+    "example": "Das Wetter ist schön.",
+    "translation": "Погода гарна."
+  },
+  {
+    "de": "wichtig",
+    "uk": "важливий",
+    "example": "Deutsch ist wichtig.",
+    "translation": "Німецька важлива."
+  },
+  {
+    "de": "schnell",
+    "uk": "швидкий, швидко",
+    "example": "Der Zug ist schnell.",
+    "translation": "Потяг швидкий."
+  },
+  {
+    "de": "langsam",
+    "uk": "повільний, повільно",
+    "example": "Bitte sprich langsam.",
+    "translation": "Будь ласка, говори повільно."
+  },
+  {
+    "de": "die Zeit",
+    "uk": "час",
+    "example": "Ich habe heute Zeit.",
+    "translation": "У мене сьогодні є час."
+  },
+  {
+    "de": "das Wetter",
+    "uk": "погода",
+    "example": "Das Wetter ist heute gut.",
+    "translation": "Сьогодні гарна погода."
+  },
+  {
+    "de": "die Stadt",
+    "uk": "місто",
+    "example": "Die Stadt ist sehr groß.",
+    "translation": "Місто дуже велике."
+  },
+  {
+    "de": "das Haus",
+    "uk": "будинок",
+    "example": "Mein Haus ist klein.",
+    "translation": "Мій будинок маленький."
+  },
+  {
+    "de": "die Frage",
+    "uk": "запитання",
+    "example": "Ich habe eine Frage.",
+    "translation": "У мене є запитання."
+  },
+  {
+    "de": "die Antwort",
+    "uk": "відповідь",
+    "example": "Die Antwort ist richtig.",
+    "translation": "Відповідь правильна."
+  },
+  {
+    "de": "verstehen",
+    "uk": "розуміти",
+    "example": "Ich verstehe die Frage.",
+    "translation": "Я розумію запитання."
+  }
+]
