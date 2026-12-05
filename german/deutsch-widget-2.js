@@ -32,7 +32,7 @@ try {
 
   try {
     const syncRequest = new Request(
-      SUPABASE_URL + "/rest/v1/deutsch_sync?id=eq.1&select=word_index"
+      SUPABASE_URL + "/rest/v1/deutsch_sync_2?id=eq.1&select=word_index"
     );
     syncRequest.headers = {
       "apikey": SUPABASE_KEY,
